@@ -1,0 +1,448 @@
+@@@ asciidoc headers
+[cols="<8,>7,>9",options="header"]
+|====
+| Name   |   Age |   Score 
+| Alice  |    24 |   1.5   
+| Bob    |    19 | 123.456 
+|====
+@@@ asciidoc noheaders
+[cols="<7,>4,>9"]
+|====
+| Alice | 24 |   1.5   
+| Bob   | 19 | 123.456 
+|====
+@@@ colon_grid headers
++--------+-------+---------+
+| Name   | Age   | Score   |
++:=======+:======+:========+
+| Alice  | 24    | 1.5     |
++--------+-------+---------+
+| Bob    | 19    | 123.456 |
++--------+-------+---------+
+@@@ colon_grid noheaders
++-------+----+---------+
+| Alice | 24 | 1.5     |
++-------+----+---------+
+| Bob   | 19 | 123.456 |
++-------+----+---------+
+@@@ double_grid headers
+╔════════╦═══════╦═════════╗
+║ Name   ║   Age ║   Score ║
+╠════════╬═══════╬═════════╣
+║ Alice  ║    24 ║   1.5   ║
+╠════════╬═══════╬═════════╣
+║ Bob    ║    19 ║ 123.456 ║
+╚════════╩═══════╩═════════╝
+@@@ double_grid noheaders
+╔═══════╦════╦═════════╗
+║ Alice ║ 24 ║   1.5   ║
+╠═══════╬════╬═════════╣
+║ Bob   ║ 19 ║ 123.456 ║
+╚═══════╩════╩═════════╝
+@@@ double_outline headers
+╔════════╦═══════╦═════════╗
+║ Name   ║   Age ║   Score ║
+╠════════╬═══════╬═════════╣
+║ Alice  ║    24 ║   1.5   ║
+║ Bob    ║    19 ║ 123.456 ║
+╚════════╩═══════╩═════════╝
+@@@ double_outline noheaders
+╔═══════╦════╦═════════╗
+║ Alice ║ 24 ║   1.5   ║
+║ Bob   ║ 19 ║ 123.456 ║
+╚═══════╩════╩═════════╝
+@@@ fancy_grid headers
+╒════════╤═══════╤═════════╕
+│ Name   │   Age │   Score │
+╞════════╪═══════╪═════════╡
+│ Alice  │    24 │   1.5   │
+├────────┼───────┼─────────┤
+│ Bob    │    19 │ 123.456 │
+╘════════╧═══════╧═════════╛
+@@@ fancy_grid noheaders
+╒═══════╤════╤═════════╕
+│ Alice │ 24 │   1.5   │
+├───────┼────┼─────────┤
+│ Bob   │ 19 │ 123.456 │
+╘═══════╧════╧═════════╛
+@@@ fancy_outline headers
+╒════════╤═══════╤═════════╕
+│ Name   │   Age │   Score │
+╞════════╪═══════╪═════════╡
+│ Alice  │    24 │   1.5   │
+│ Bob    │    19 │ 123.456 │
+╘════════╧═══════╧═════════╛
+@@@ fancy_outline noheaders
+╒═══════╤════╤═════════╕
+│ Alice │ 24 │   1.5   │
+│ Bob   │ 19 │ 123.456 │
+╘═══════╧════╧═════════╛
+@@@ github headers
+| Name   |   Age |   Score |
+|--------|-------|---------|
+| Alice  |    24 |   1.5   |
+| Bob    |    19 | 123.456 |
+@@@ github noheaders
+|-------|----|---------|
+| Alice | 24 |   1.5   |
+| Bob   | 19 | 123.456 |
+@@@ grid headers
++--------+-------+---------+
+| Name   |   Age |   Score |
++========+=======+=========+
+| Alice  |    24 |   1.5   |
++--------+-------+---------+
+| Bob    |    19 | 123.456 |
++--------+-------+---------+
+@@@ grid noheaders
++-------+----+---------+
+| Alice | 24 |   1.5   |
++-------+----+---------+
+| Bob   | 19 | 123.456 |
++-------+----+---------+
+@@@ heavy_grid headers
+┏━━━━━━━━┳━━━━━━━┳━━━━━━━━━┓
+┃ Name   ┃   Age ┃   Score ┃
+┣━━━━━━━━╋━━━━━━━╋━━━━━━━━━┫
+┃ Alice  ┃    24 ┃   1.5   ┃
+┣━━━━━━━━╋━━━━━━━╋━━━━━━━━━┫
+┃ Bob    ┃    19 ┃ 123.456 ┃
+┗━━━━━━━━┻━━━━━━━┻━━━━━━━━━┛
+@@@ heavy_grid noheaders
+┏━━━━━━━┳━━━━┳━━━━━━━━━┓
+┃ Alice ┃ 24 ┃   1.5   ┃
+┣━━━━━━━╋━━━━╋━━━━━━━━━┫
+┃ Bob   ┃ 19 ┃ 123.456 ┃
+┗━━━━━━━┻━━━━┻━━━━━━━━━┛
+@@@ heavy_outline headers
+┏━━━━━━━━┳━━━━━━━┳━━━━━━━━━┓
+┃ Name   ┃   Age ┃   Score ┃
+┣━━━━━━━━╋━━━━━━━╋━━━━━━━━━┫
+┃ Alice  ┃    24 ┃   1.5   ┃
+┃ Bob    ┃    19 ┃ 123.456 ┃
+┗━━━━━━━━┻━━━━━━━┻━━━━━━━━━┛
+@@@ heavy_outline noheaders
+┏━━━━━━━┳━━━━┳━━━━━━━━━┓
+┃ Alice ┃ 24 ┃   1.5   ┃
+┃ Bob   ┃ 19 ┃ 123.456 ┃
+┗━━━━━━━┻━━━━┻━━━━━━━━━┛
+@@@ html headers
+<table>
+<thead>
+<tr><th>Name  </th><th style="text-align: right;">  Age</th><th style="text-align: right;">  Score</th></tr>
+</thead>
+<tbody>
+<tr><td>Alice </td><td style="text-align: right;">   24</td><td style="text-align: right;">  1.5  </td></tr>
+<tr><td>Bob   </td><td style="text-align: right;">   19</td><td style="text-align: right;">123.456</td></tr>
+</tbody>
+</table>
+@@@ html noheaders
+<table>
+<tbody>
+<tr><td>Alice</td><td style="text-align: right;">24</td><td style="text-align: right;">  1.5  </td></tr>
+<tr><td>Bob  </td><td style="text-align: right;">19</td><td style="text-align: right;">123.456</td></tr>
+</tbody>
+</table>
+@@@ jira headers
+|| Name   ||   Age ||   Score ||
+| Alice  |    24 |   1.5   |
+| Bob    |    19 | 123.456 |
+@@@ jira noheaders
+| Alice | 24 |   1.5   |
+| Bob   | 19 | 123.456 |
+@@@ latex headers
+\begin{tabular}{lrr}
+\hline
+ Name   &   Age &   Score \\
+\hline
+ Alice  &    24 &   1.5   \\
+ Bob    &    19 & 123.456 \\
+\hline
+\end{tabular}
+@@@ latex noheaders
+\begin{tabular}{lrr}
+\hline
+ Alice & 24 &   1.5   \\
+ Bob   & 19 & 123.456 \\
+\hline
+\end{tabular}
+@@@ latex_booktabs headers
+\begin{tabular}{lrr}
+\toprule
+ Name   &   Age &   Score \\
+\midrule
+ Alice  &    24 &   1.5   \\
+ Bob    &    19 & 123.456 \\
+\bottomrule
+\end{tabular}
+@@@ latex_booktabs noheaders
+\begin{tabular}{lrr}
+\toprule
+ Alice & 24 &   1.5   \\
+ Bob   & 19 & 123.456 \\
+\bottomrule
+\end{tabular}
+@@@ latex_longtable headers
+\begin{longtable}{lrr}
+\hline
+ Name   &   Age &   Score \\
+\hline
+\endhead
+ Alice  &    24 &   1.5   \\
+ Bob    &    19 & 123.456 \\
+\hline
+\end{longtable}
+@@@ latex_longtable noheaders
+\begin{longtable}{lrr}
+\hline
+ Alice & 24 &   1.5   \\
+ Bob   & 19 & 123.456 \\
+\hline
+\end{longtable}
+@@@ latex_raw headers
+\begin{tabular}{lrr}
+\hline
+ Name   &   Age &   Score \\
+\hline
+ Alice  &    24 &   1.5   \\
+ Bob    &    19 & 123.456 \\
+\hline
+\end{tabular}
+@@@ latex_raw noheaders
+\begin{tabular}{lrr}
+\hline
+ Alice & 24 &   1.5   \\
+ Bob   & 19 & 123.456 \\
+\hline
+\end{tabular}
+@@@ mediawiki headers
+{| class="wikitable" style="text-align: left;"
+|+ <!-- caption -->
+|-
+! Name   !! style="text-align: right;"|   Age !! style="text-align: right;"|   Score
+|-
+| Alice  || style="text-align: right;"|    24 || style="text-align: right;"|   1.5
+|-
+| Bob    || style="text-align: right;"|    19 || style="text-align: right;"| 123.456
+|}
+@@@ mediawiki noheaders
+{| class="wikitable" style="text-align: left;"
+|+ <!-- caption -->
+|-
+| Alice || style="text-align: right;"| 24 || style="text-align: right;"|   1.5
+|-
+| Bob   || style="text-align: right;"| 19 || style="text-align: right;"| 123.456
+|}
+@@@ mixed_grid headers
+┍━━━━━━━━┯━━━━━━━┯━━━━━━━━━┑
+│ Name   │   Age │   Score │
+┝━━━━━━━━┿━━━━━━━┿━━━━━━━━━┥
+│ Alice  │    24 │   1.5   │
+├────────┼───────┼─────────┤
+│ Bob    │    19 │ 123.456 │
+┕━━━━━━━━┷━━━━━━━┷━━━━━━━━━┙
+@@@ mixed_grid noheaders
+┍━━━━━━━┯━━━━┯━━━━━━━━━┑
+│ Alice │ 24 │   1.5   │
+├───────┼────┼─────────┤
+│ Bob   │ 19 │ 123.456 │
+┕━━━━━━━┷━━━━┷━━━━━━━━━┙
+@@@ mixed_outline headers
+┍━━━━━━━━┯━━━━━━━┯━━━━━━━━━┑
+│ Name   │   Age │   Score │
+┝━━━━━━━━┿━━━━━━━┿━━━━━━━━━┥
+│ Alice  │    24 │   1.5   │
+│ Bob    │    19 │ 123.456 │
+┕━━━━━━━━┷━━━━━━━┷━━━━━━━━━┙
+@@@ mixed_outline noheaders
+┍━━━━━━━┯━━━━┯━━━━━━━━━┑
+│ Alice │ 24 │   1.5   │
+│ Bob   │ 19 │ 123.456 │
+┕━━━━━━━┷━━━━┷━━━━━━━━━┙
+@@@ moinmoin headers
+|| ''' Name   ''' ||<style="text-align: right;"> '''   Age ''' ||<style="text-align: right;"> '''   Score ''' ||
+||  Alice   ||<style="text-align: right;">     24  ||<style="text-align: right;">    1.5    ||
+||  Bob     ||<style="text-align: right;">     19  ||<style="text-align: right;">  123.456  ||
+@@@ moinmoin noheaders
+||  Alice  ||<style="text-align: right;">  24  ||<style="text-align: right;">    1.5    ||
+||  Bob    ||<style="text-align: right;">  19  ||<style="text-align: right;">  123.456  ||
+@@@ orgtbl headers
+| Name   |   Age |   Score |
+|--------+-------+---------|
+| Alice  |    24 |   1.5   |
+| Bob    |    19 | 123.456 |
+@@@ orgtbl noheaders
+| Alice | 24 |   1.5   |
+| Bob   | 19 | 123.456 |
+@@@ outline headers
++--------+-------+---------+
+| Name   |   Age |   Score |
++========+=======+=========+
+| Alice  |    24 |   1.5   |
+| Bob    |    19 | 123.456 |
++--------+-------+---------+
+@@@ outline noheaders
++-------+----+---------+
+| Alice | 24 |   1.5   |
+| Bob   | 19 | 123.456 |
++-------+----+---------+
+@@@ pipe headers
+| Name   |   Age |   Score |
+|:-------|------:|--------:|
+| Alice  |    24 |   1.5   |
+| Bob    |    19 | 123.456 |
+@@@ pipe noheaders
+|:------|---:|--------:|
+| Alice | 24 |   1.5   |
+| Bob   | 19 | 123.456 |
+@@@ plain headers
+Name      Age    Score
+Alice      24    1.5
+Bob        19  123.456
+@@@ plain noheaders
+Alice  24    1.5
+Bob    19  123.456
+@@@ presto headers
+ Name   |   Age |   Score
+--------+-------+---------
+ Alice  |    24 |   1.5
+ Bob    |    19 | 123.456
+@@@ presto noheaders
+ Alice | 24 |   1.5
+ Bob   | 19 | 123.456
+@@@ pretty headers
++-------+-----+---------+
+| Name  | Age |  Score  |
++-------+-----+---------+
+| Alice | 24  |   1.5   |
+|  Bob  | 19  | 123.456 |
++-------+-----+---------+
+@@@ pretty noheaders
++-------+----+---------+
+| Alice | 24 |   1.5   |
+|  Bob  | 19 | 123.456 |
++-------+----+---------+
+@@@ psql headers
++--------+-------+---------+
+| Name   |   Age |   Score |
+|--------+-------+---------|
+| Alice  |    24 |   1.5   |
+| Bob    |    19 | 123.456 |
++--------+-------+---------+
+@@@ psql noheaders
++-------+----+---------+
+| Alice | 24 |   1.5   |
+| Bob   | 19 | 123.456 |
++-------+----+---------+
+@@@ rounded_grid headers
+╭────────┬───────┬─────────╮
+│ Name   │   Age │   Score │
+├────────┼───────┼─────────┤
+│ Alice  │    24 │   1.5   │
+├────────┼───────┼─────────┤
+│ Bob    │    19 │ 123.456 │
+╰────────┴───────┴─────────╯
+@@@ rounded_grid noheaders
+╭───────┬────┬─────────╮
+│ Alice │ 24 │   1.5   │
+├───────┼────┼─────────┤
+│ Bob   │ 19 │ 123.456 │
+╰───────┴────┴─────────╯
+@@@ rounded_outline headers
+╭────────┬───────┬─────────╮
+│ Name   │   Age │   Score │
+├────────┼───────┼─────────┤
+│ Alice  │    24 │   1.5   │
+│ Bob    │    19 │ 123.456 │
+╰────────┴───────┴─────────╯
+@@@ rounded_outline noheaders
+╭───────┬────┬─────────╮
+│ Alice │ 24 │   1.5   │
+│ Bob   │ 19 │ 123.456 │
+╰───────┴────┴─────────╯
+@@@ rst headers
+======  =====  =======
+Name      Age    Score
+======  =====  =======
+Alice      24    1.5
+Bob        19  123.456
+======  =====  =======
+@@@ rst noheaders
+=====  ==  =======
+Alice  24    1.5
+Bob    19  123.456
+=====  ==  =======
+@@@ simple headers
+Name      Age    Score
+------  -----  -------
+Alice      24    1.5
+Bob        19  123.456
+@@@ simple noheaders
+-----  --  -------
+Alice  24    1.5
+Bob    19  123.456
+-----  --  -------
+@@@ simple_grid headers
+┌────────┬───────┬─────────┐
+│ Name   │   Age │   Score │
+├────────┼───────┼─────────┤
+│ Alice  │    24 │   1.5   │
+├────────┼───────┼─────────┤
+│ Bob    │    19 │ 123.456 │
+└────────┴───────┴─────────┘
+@@@ simple_grid noheaders
+┌───────┬────┬─────────┐
+│ Alice │ 24 │   1.5   │
+├───────┼────┼─────────┤
+│ Bob   │ 19 │ 123.456 │
+└───────┴────┴─────────┘
+@@@ simple_outline headers
+┌────────┬───────┬─────────┐
+│ Name   │   Age │   Score │
+├────────┼───────┼─────────┤
+│ Alice  │    24 │   1.5   │
+│ Bob    │    19 │ 123.456 │
+└────────┴───────┴─────────┘
+@@@ simple_outline noheaders
+┌───────┬────┬─────────┐
+│ Alice │ 24 │   1.5   │
+│ Bob   │ 19 │ 123.456 │
+└───────┴────┴─────────┘
+@@@ textile headers
+|_.  Name   |_.   Age |_.   Score |
+|<. Alice   |>.    24 |>.   1.5   |
+|<. Bob     |>.    19 |>. 123.456 |
+@@@ textile noheaders
+|<. Alice  |>. 24 |>.   1.5   |
+|<. Bob    |>. 19 |>. 123.456 |
+@@@ tsv headers
+Name  	  Age	  Score
+Alice 	   24	  1.5
+Bob   	   19	123.456
+@@@ tsv noheaders
+Alice	24	  1.5
+Bob  	19	123.456
+@@@ unsafehtml headers
+<table>
+<thead>
+<tr><th>Name  </th><th style="text-align: right;">  Age</th><th style="text-align: right;">  Score</th></tr>
+</thead>
+<tbody>
+<tr><td>Alice </td><td style="text-align: right;">   24</td><td style="text-align: right;">  1.5  </td></tr>
+<tr><td>Bob   </td><td style="text-align: right;">   19</td><td style="text-align: right;">123.456</td></tr>
+</tbody>
+</table>
+@@@ unsafehtml noheaders
+<table>
+<tbody>
+<tr><td>Alice</td><td style="text-align: right;">24</td><td style="text-align: right;">  1.5  </td></tr>
+<tr><td>Bob  </td><td style="text-align: right;">19</td><td style="text-align: right;">123.456</td></tr>
+</tbody>
+</table>
+@@@ youtrack headers
+||  Name    ||    Age  ||    Score  ||
+|  Alice   |     24  |    1.5    |
+|  Bob     |     19  |  123.456  |
+@@@ youtrack noheaders
+|  Alice  |  24  |    1.5    |
+|  Bob    |  19  |  123.456  |

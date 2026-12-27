@@ -1,0 +1,17 @@
+[package]
+name = "tabulate-exact"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Table formatting matching Python tabulate's 37 formats (fancy_grid, orgtbl, presto, mediawiki, latex, pipe, ...) with floatfmt/intfmt/numalign semantics; see README for documented deviations"
+readme = "README.md"
+repository = "https://github.com/Ru0k3/tabulate-exact"
+homepage = "https://github.com/Ru0k3/tabulate-exact"
+documentation = "https://docs.rs/tabulate-exact"
+keywords = ["table", "tabulate", "markdown", "latex", "formatting"]
+categories = ["text-processing"]
+# Whitelist: PUBLISH-CHECKLIST.md and any other scratch files stay out.
+include = ["src/**/*.rs", "tests/**/*.rs", "tests/**/*.txt", "README.md", "LICENSE"]
+
+[dependencies]
